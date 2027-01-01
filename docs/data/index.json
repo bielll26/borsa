@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T23:47:44+01:00",
+  "generatedAt": "2027-01-01T23:50:55+01:00",
   "universe": "todos",
   "periods": [
     7,
@@ -12,7 +12,7 @@
       "label": "Diario",
       "file": "1d.json",
       "session": "2026-12-31",
-      "generatedAt": "2026-12-31T23:48:46+01:00",
+      "generatedAt": "2027-01-01T23:51:59+01:00",
       "count": 80,
       "withCrosses": 4,
       "errors": 5
